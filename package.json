@@ -1,0 +1,14 @@
+{
+  "name": "qureo-ai-agent",
+  "version": "1.0.0",
+  "description": "An educational WhatsApp assistant for QUREO learning support.",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
